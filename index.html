@@ -1,103 +1,162 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Elite Finds Daily</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f4f8ff;
-      color: #0a2a5e;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elite Finds Daily</title>
 
-    header {
-      background: #1e5eff;
-      color: white;
-      padding: 20px;
-      text-align: center;
-    }
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f8ff;
+  color: #0a2a5e;
+}
 
-    header h1 {
-      margin: 0;
-      font-size: 28px;
-    }
+header {
+  background: #1e5eff;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
 
-    header p {
-      margin: 5px 0 0;
-      font-size: 14px;
-    }
+header h1 {
+  margin: 0;
+}
 
-    .container {
-      padding: 20px;
-      text-align: center;
-    }
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 15px;
+}
 
-    .categories {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-      gap: 15px;
-      margin-top: 20px;
-    }
+nav button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #1e5eff;
+  color: white;
+  font-weight: bold;
+}
 
-    .card {
-      background: white;
-      padding: 20px;
-      border-radius: 12px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-      font-weight: bold;
-      cursor: pointer;
-    }
+nav button:hover {
+  background: #003fd1;
+}
 
-    .card:hover {
-      background: #e8f0ff;
-    }
+.container {
+  padding: 20px;
+}
 
-    .btn {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 10px 15px;
-      background: #1e5eff;
-      color: white;
-      text-decoration: none;
-      border-radius: 8px;
-    }
+.products {
+  display: none;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
 
-    footer {
-      margin-top: 40px;
-      padding: 15px;
-      text-align: center;
-      font-size: 12px;
-      color: gray;
-    }
-  </style>
+.product {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.product a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: #1e5eff;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.product a:hover {
+  background: #003fd1;
+}
+</style>
 </head>
+
 <body>
 
 <header>
   <h1>Elite Finds Daily</h1>
-  <p>Discover the Best Amazon Finds Every Day</p>
+  <p>Best Amazon Finds in One Place 🔥</p>
 </header>
 
-<div class="container">
-  <h2>Shop Categories</h2>
+<nav>
+  <button onclick="show('fashion')">👗 Fashion</button>
+  <button onclick="show('beauty')">💄 Beauty</button>
+  <button onclick="show('home')">🏡 Home</button>
+  <button onclick="show('tech')">📱 Tech</button>
+</nav>
 
-  <div class="categories">
-    <div class="card">👗 Fashion</div>
-    <div class="card">💄 Beauty</div>
-    <div class="card">🏡 Home</div>
-    <div class="card">📱 Tech</div>
+<div class="container">
+
+<!-- FASHION -->
+<div id="fashion" class="products">
+  <div class="product">
+    <h3>Summer Dress</h3>
+    <a href="YOUR-AFFILIATE-LINK" target="_blank">Buy on Amazon</a>
   </div>
 
-  <a class="btn" href="https://www.pinterest.com/elitefindsdaily0731" target="_blank">
-    Follow on Pinterest
-  </a>
-
-  <footer>
-    © 2026 Elite Finds Daily
-  </footer>
+  <div class="product">
+    <h3>Trendy Sneakers</h3>
+    <a href="YOUR-AFFILIATE-LINK" target="_blank">Buy on Amazon</a>
+  </div>
 </div>
+
+<!-- BEAUTY -->
+<div id="beauty" class="products">
+  <div class="product">
+    <h3>Skincare Set</h3>
+    <a href="YOUR-AFFILIATE-LINK" target="_blank">Buy on Amazon</a>
+  </div>
+
+  <div class="product">
+    <h3>Makeup Brushes</h3>
+    <a href="YOUR-AFFILIATE-LINK" target="_blank">Buy on Amazon</a>
+  </div>
+</div>
+
+<!-- HOME -->
+<div id="home" class="products">
+  <div class="product">
+    <h3>LED Room Lights</h3>
+    <a href="YOUR-AFFILIATE-LINK" target="_blank">Buy on Amazon</a>
+  </div>
+
+  <div class="product">
+    <h3>Home Decor Set</h3>
+    <a href="YOUR-AFFILIATE-LINK" target="_blank">Buy on Amazon</a>
+  </div>
+</div>
+
+<!-- TECH -->
+<div id="tech" class="products">
+  <div class="product">
+    <h3>Wireless Earbuds</h3>
+    <a href="YOUR-AFFILIATE-LINK" target="_blank">Buy on Amazon</a>
+  </div>
+
+  <div class="product">
+    <h3>Phone Charger</h3>
+    <a href="YOUR-AFFILIATE-LINK" target="_blank">Buy on Amazon</a>
+  </div>
+</div>
+
+</div>
+
+<script>
+function show(category) {
+  let sections = document.querySelectorAll('.products');
+  sections.forEach(sec => sec.style.display = 'none');
+  document.getElementById(category).style.display = 'grid';
+}
+</script>
 
 </body>
 </html>
