@@ -8,46 +8,69 @@
 <style>
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f4f8ff;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(180deg, #f4f8ff, #ffffff);
   color: #0a2a5e;
 }
 
+/* HEADER */
 header {
-  background: #1e5eff;
+  background: linear-gradient(135deg, #1e5eff, #003fd1);
   color: white;
   text-align: center;
-  padding: 20px;
+  padding: 35px 20px;
 }
 
 header h1 {
   margin: 0;
+  font-size: 34px;
+  letter-spacing: 1px;
 }
 
+header p {
+  margin-top: 8px;
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+/* NAV BUTTONS */
 nav {
   display: flex;
   justify-content: center;
-  gap: 10px;
+  gap: 12px;
   flex-wrap: wrap;
-  padding: 15px;
+  padding: 20px;
 }
 
 nav button {
-  padding: 10px 15px;
+  padding: 12px 18px;
   border: none;
-  border-radius: 8px;
+  border-radius: 50px;
   cursor: pointer;
-  background: #1e5eff;
-  color: white;
+  background: white;
+  color: #1e5eff;
   font-weight: bold;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  transition: 0.2s;
 }
 
 nav button:hover {
-  background: #003fd1;
+  background: #1e5eff;
+  color: white;
+  transform: scale(1.05);
 }
 
+/* SECTION TITLE */
+.section-title {
+  text-align: center;
+  font-size: 20px;
+  margin: 10px 0 20px;
+  font-weight: bold;
+}
+
+/* PRODUCTS */
 .container {
-  padding: 20px;
+  padding: 10px 20px 40px;
 }
 
 .products {
@@ -59,23 +82,44 @@ nav button:hover {
 .product {
   background: white;
   padding: 15px;
-  border-radius: 12px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border-radius: 16px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
   text-align: center;
+  transition: 0.2s;
+}
+
+.product:hover {
+  transform: translateY(-5px);
 }
 
 .product a {
   display: inline-block;
   margin-top: 10px;
-  padding: 8px 12px;
+  padding: 10px 14px;
   background: #1e5eff;
   color: white;
   text-decoration: none;
-  border-radius: 8px;
+  border-radius: 10px;
 }
 
-.product a:hover {
-  background: #003fd1;
+/* REVIEWS */
+.reviews {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.review-box {
+  background: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.review-box span {
+  font-weight: bold;
+  color: #1e5eff;
 }
 </style>
 </head>
@@ -83,68 +127,81 @@ nav button:hover {
 <body>
 
 <header>
-  <h1>Elite Finds Daily</h1>
-  <p>Best Amazon Finds in One Place 🔥</p>
+  <h1>✨ Elite Finds Daily ✨</h1>
+  <p>Trending Amazon Finds • Fashion • Beauty • Home • Tech</p>
 </header>
 
 <nav>
+  <button onclick="show('home')">🏠 Home</button>
   <button onclick="show('fashion')">👗 Fashion</button>
   <button onclick="show('beauty')">💄 Beauty</button>
-  <button onclick="show('home')">🏡 Home</button>
+  <button onclick="show('homeitems')">🏡 Home</button>
   <button onclick="show('tech')">📱 Tech</button>
 </nav>
 
 <div class="container">
 
-<!-- FASHION -->
-<div id="fashion" class="products">
-  <div class="product">
-    <h3>Summer Dress</h3>
-    <a href="YOUR-AFFILIATE-LINK" target="_blank">Buy on Amazon</a>
-  </div>
-
-  <div class="product">
-    <h3>Trendy Sneakers</h3>
-    <a href="YOUR-AFFILIATE-LINK" target="_blank">Buy on Amazon</a>
-  </div>
-</div>
-
-<!-- BEAUTY -->
-<div id="beauty" class="products">
-  <div class="product">
-    <h3>Skincare Set</h3>
-    <a href="YOUR-AFFILIATE-LINK" target="_blank">Buy on Amazon</a>
-  </div>
-
-  <div class="product">
-    <h3>Makeup Brushes</h3>
-    <a href="YOUR-AFFILIATE-LINK" target="_blank">Buy on Amazon</a>
-  </div>
-</div>
-
 <!-- HOME -->
-<div id="home" class="products">
-  <div class="product">
-    <h3>LED Room Lights</h3>
-    <a href="YOUR-AFFILIATE-LINK" target="_blank">Buy on Amazon</a>
-  </div>
+<div id="home" class="products" style="display:grid;">
+  <div class="section-title">🔥 Featured Finds</div>
 
-  <div class="product">
-    <h3>Home Decor Set</h3>
-    <a href="YOUR-AFFILIATE-LINK" target="_blank">Buy on Amazon</a>
-  </div>
-</div>
-
-<!-- TECH -->
-<div id="tech" class="products">
   <div class="product">
     <h3>Wireless Earbuds</h3>
     <a href="YOUR-AFFILIATE-LINK" target="_blank">Buy on Amazon</a>
   </div>
 
   <div class="product">
-    <h3>Phone Charger</h3>
+    <h3>Trendy Summer Dress</h3>
     <a href="YOUR-AFFILIATE-LINK" target="_blank">Buy on Amazon</a>
+  </div>
+</div>
+
+<!-- FASHION -->
+<div id="fashion" class="products">
+  <div class="product">
+    <h3>Fashion Pick 1</h3>
+    <a href="YOUR-AFFILIATE-LINK">Buy on Amazon</a>
+  </div>
+</div>
+
+<!-- BEAUTY -->
+<div id="beauty" class="products">
+  <div class="product">
+    <h3>Beauty Must-Have</h3>
+    <a href="YOUR-AFFILIATE-LINK">Buy on Amazon</a>
+  </div>
+</div>
+
+<!-- HOME ITEMS -->
+<div id="homeitems" class="products">
+  <div class="product">
+    <h3>LED Room Lights</h3>
+    <a href="YOUR-AFFILIATE-LINK">Buy on Amazon</a>
+  </div>
+</div>
+
+<!-- TECH -->
+<div id="tech" class="products">
+  <div class="product">
+    <h3>Tech Gadget</h3>
+    <a href="YOUR-AFFILIATE-LINK">Buy on Amazon</a>
+  </div>
+</div>
+
+<!-- REVIEWS SECTION -->
+<div class="reviews">
+  <div class="section-title">⭐ Featured Reviews</div>
+
+  <div class="review-box">
+    <span>Sophia:</span> “I found the cutest items here — everything shipped fast and was exactly like the pictures!”
+  </div>
+
+  <div class="review-box">
+    <span>Emily:</span> “Love this site! The fashion picks are always on trend 🔥”
+  </div>
+
+  <div class="review-box">
+    <span>Jordan:</span> “Super easy to shop and find cool Amazon deals in one place.”
   </div>
 </div>
 
